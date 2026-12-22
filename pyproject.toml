@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ponte-a2a-mcp"
+version = "1.0.0"
+description = "Agente A2A que é host MCP por dentro, e o servidor MCP que ele consome"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp==2.3.0",
+    "starlette==1.7.0",
+    "uvicorn==0.54.0",
+]
+
+# Os dois processos rodam a partir das pastas, então `pip install .` só instala as dependências.
+[tool.setuptools]
+py-modules = []
